@@ -1,8 +1,16 @@
 # EDUARDORB WORLD | Não Seguidores Free
 
+## 1.2.0 — pacote para revisão
+
+Importação local conservadora de ZIP/JSON/HTML, auditoria de registros inválidos e histórico por conta independente de snapshot. Contas indisponíveis não são deduzidas pelo nome. Resultados antigos podem ser revistos; eventos de até 7 dias são reaproveitados na análise. A verificação antes de remoção continua obrigatória.
+
+Antes de importar novamente, identifique a conta de uma análise antiga no novo painel para preservar a associação do histórico, fila e proteção. Faça backup antes de atualizar. Veja [auditoria, comparação e testes](AUDIT-v1.2.0.md) e [instalação](INSTALLATION.md). O download público fixo abaixo permanece inalterado e não corresponde ao candidato 1.2.0.
+
+Desenvolvimento: `npm ci --ignore-scripts`, `npm test`, `npm run check`. Os módulos novos são fontes legíveis; o aplicativo legado só está disponível em formato compilado e agora formatado para revisão.
+
 ![Não Seguidores Free — EDUARDORB WORLD](branding/banner.svg)
 
-![Version](https://img.shields.io/badge/versão-1.1.2-2563eb)
+![Version](https://img.shields.io/badge/candidato-1.2.0-2563eb)
 ![Chrome](https://img.shields.io/badge/Chrome-110%2B-38bdf8)
 ![Free](https://img.shields.io/badge/uso-gratuito-16803c)
 
@@ -60,3 +68,4 @@ Informe a versão da extensão, navegador, sistema operacional e descrição do 
 Uso gratuito e modificações para uso próprio; redistribuição e revenda não autorizadas são proibidas para componentes próprios, respeitadas as licenças de terceiros. O pacote é compilado. A auditoria integral de segurança e o inventário completo de dependências permanecem pendentes. O desenvolvedor relata teste prático bem-sucedido; não houve validação independente.
 
 [Portfólio oficial — EDUARDORB WORLD](https://eduardorbworld.github.io/eduardorbworld/)
+
