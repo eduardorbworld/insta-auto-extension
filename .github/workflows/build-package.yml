@@ -11,6 +11,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - run: npm ci --ignore-scripts
+      - run: npm test
       - run: node tools/check-package.mjs
       - name: Package approved runtime files
         shell: bash
@@ -20,10 +22,8 @@ jobs:
           [[ "$version" =~ ^[0-9]+(\.[0-9]+){1,3}$ ]]
           mkdir -p output
           archive="seguidores-locais-v${version}.zip"
-          zip -X -q -r "output/$archive" manifest.json index.html background.js assets icons README.md LICENSE PRIVACY.md THIRD_PARTY_NOTICES.md LEIA-ME-v1.1.2.txt
-          cd output
-          unzip -t "$archive"
-          sha256sum "$archive" > "$archive.sha256"
+          node tools/package.mjs output
+          unzip -t "output/nao-seguidores-free-v${version}.zip"
       - uses: actions/upload-artifact@v4
         with:
           name: seguidores-locais-installation-package

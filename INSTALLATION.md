@@ -32,3 +32,13 @@ Não remova a extensão antes de fazer backup. Uma pasta diferente pode gerar ou
 O download público atual é um snapshot de commit, não um pacote acompanhado de checksum publicado. Para pacotes gerados pelo workflow, consulte [PACKAGING.md](PACKAGING.md). Não compartilhe senhas, tokens, cookies ou backups. Ações automatizadas podem causar restrições de conta; nenhuma cadência garante segurança. A revisão integral de dependências e os testes independentes permanecem pendentes.
 
 [Notas originais da versão](LEIA-ME-v1.1.2.txt) · [Privacidade](PRIVACY.md) · [Suporte](https://github.com/eduardorbworld/insta-auto-extension/issues)
+# Candidato 1.2.0 — revisão local
+
+1. Pause sessões e exporte um backup pela versão instalada. Guarde também uma cópia da pasta antiga.
+2. Para testar isoladamente, use um perfil de navegador separado e apenas os arquivos sintéticos. Extraia o ZIP 1.2.0 e carregue a pasta que contém `manifest.json` por **Carregar sem compactação**.
+3. Para atualizar a instalação existente após revisão, mantenha seu caminho e ID: substitua os arquivos da pasta e clique **Recarregar**, sem desinstalar. Confira a versão 1.2.0.
+4. A migração conserva os dados existentes, mas não inventa sua conta proprietária. No painel, use **Identificar conta desta análise** antes da próxima importação para associar histórico, proteção e fila à conta correta. Confirme o mesmo @usuário ao importar ZIPs novos.
+5. Verifique proteção, histórico e backup antes de iniciar qualquer ação online. Importar ou migrar não inicia remoções. Resultados com mais de 7 dias ou inconclusivos precisam ser revistos.
+6. Não carregue um backup 1.2.0 na versão anterior esperando conservar campos novos. Para rollback, use a pasta e o backup anteriores guardados no passo 1.
+
+O pacote é candidato para revisão. Não altera o download público nem a branch main. A pasta original em `D:` não estava disponível durante o desenvolvimento; reconcilie mudanças locais antes de substituir arquivos nela. Consulte [o relatório](AUDIT-v1.2.0.md).
