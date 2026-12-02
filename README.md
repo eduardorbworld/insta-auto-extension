@@ -68,4 +68,3 @@ Informe a versão da extensão, navegador, sistema operacional e descrição do 
 Uso gratuito e modificações para uso próprio; redistribuição e revenda não autorizadas são proibidas para componentes próprios, respeitadas as licenças de terceiros. O pacote é compilado. A auditoria integral de segurança e o inventário completo de dependências permanecem pendentes. O desenvolvedor relata teste prático bem-sucedido; não houve validação independente.
 
 [Portfólio oficial — EDUARDORB WORLD](https://eduardorbworld.github.io/eduardorbworld/)
-

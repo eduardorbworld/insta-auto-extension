@@ -20,4 +20,3 @@ replace('children: [i.jsx(SLReviewPanel, { route: E }), j],','children: [i.jsx(S
 // Comparison charts must not compare separate accounts.
 replace('const Se = [...r.snapshots].sort((xe, Qe) =>','const Se = r.snapshots.filter(s=>s.ownerKey===Q.ownerKey).sort((xe, Qe) =>');
 fs.writeFileSync(path,s);
-
